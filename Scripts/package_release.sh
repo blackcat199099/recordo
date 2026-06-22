@@ -14,9 +14,9 @@ rm -rf "$DIST"
 mkdir -p "$DIST"
 cp -R "$SRC" "$DIST/Recordo.app"
 
-echo "▶︎ 압축 (ditto로 번들 보존)"
-# ditto는 .app 번들/서명을 보존하는 macOS 표준 압축 방식
-ditto -c -k --sequesterRsrc --keepParent "$DIST/Recordo.app" "$DIST/Recordo.zip"
+echo "▶︎ 압축 (ditto로 번들/서명 보존, 애플 권장 방식)"
+# ditto는 .app 번들과 코드서명을 보존하는 macOS 표준 압축 방식
+ditto -c -k --keepParent "$DIST/Recordo.app" "$DIST/Recordo.zip"
 rm -rf "$DIST/Recordo.app"
 
 echo ""
