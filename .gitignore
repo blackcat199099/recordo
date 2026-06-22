@@ -1,0 +1,23 @@
+# Swift / SwiftPM
+.build/
+*.swiftpm
+Package.resolved
+
+# 빌드 산출물 (배포는 GitHub Releases로)
+*.app/
+dist/
+RecordoSandboxTest.app/
+
+# 아이콘 생성 임시 파일
+Scripts/icon_1024.png
+Scripts/Recordo.iconset/
+
+# macOS
+.DS_Store
+
+# Xcode (앱스토어용으로 변환 시)
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.xcuserstate
+DerivedData/
